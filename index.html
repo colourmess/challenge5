@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Business blog">
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Business Blog Card | devChallenges.io</title>
+
+    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        background-color: #F2F5F9;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Lato', sans-serif;
+        display: flex;
+        flex-direction: column;
+      }
+      .container {
+        background-color: #FFFFFF;
+        max-width: 400px;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0px 4px 12px rgba(0,0,0,0.05);
+      }
+      img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .text {
+        padding: 20px;
+        position: relative;
+      }
+      .text h1 {
+        color: #111729;
+        font-size: 24px;
+        font-family: 'Poppins', sans-serif;
+        margin-bottom: 15px;
+      }
+      .text p {
+        color: #4A5567;
+        font-size: 16px;
+      }
+      .person {
+        border-top: 1px solid #e6e6e6;
+        display: flex;
+        padding: 20px;
+      }
+      .person img {
+        border-radius: 50px;
+        width: 40px;
+        height: 100%;
+        border: 2px solid #F2F5F9;
+        margin-right: 15px;
+      }
+      .name {
+        color: #111729;
+        font-weight: 600;
+        font-size: 16px;
+      }
+      .job {
+        color: #4A5567;
+        font-size: 16px;
+        margin-bottom: 10px;
+      }
+
+      .author-info {
+        font-size: 14px;
+        text-align: center;
+        margin-top: 36px;
+        color: rgb(55, 65, 81);
+      }
+
+      .author-info a {
+        color: rgb(55, 65, 81);
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img src="resources/hero-image-1.jpg" alt="meeting">
+      <div class="text">
+        <h1>Perfect solution for small business</h1>
+        <p>Small businesses need to generate leads to grow. You can use tools like Ringy.</p>
+      </div>
+      <div class="person">
+        <img src="resources/avatar-image-business-card-1.png" alt="avatar">
+        <div>
+          <p class="name">Amy Burgess</p>
+          <p class="job">Customer Manger, Solution Oy</p>
+        </div>
+      </div>
+    </div>
+    <div class="author-info">
+      Coded by <a href="#">Arta</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </div>
+  </body>
+</html>
